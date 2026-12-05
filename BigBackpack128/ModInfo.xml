@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+  <Name value="BigBackpack128" />
+  <DisplayName value="Big Backpack (128 Slots)" />
+  <Version value="1.2.8" />
+  <Description value="Fixed 128-slot backpack shown as one 16x8 grid." />
+  <Author value="Bailey" />
+  <Website value="" />
+</xml>

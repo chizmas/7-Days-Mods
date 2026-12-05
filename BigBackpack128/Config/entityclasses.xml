@@ -1,0 +1,11 @@
+<configs>
+  <!-- All 128 slots always shown: raise the hard cap (vanilla 96) and base bag size (vanilla 48). -->
+  <set xpath="/entity_classes/entity_class[@name='playerMale']/property[@name='MaxBagSize']/@value">128</set>
+  <set xpath="/entity_classes/entity_class[@name='playerMale']//passive_effect[@name='BagSize']/@value">128</set>
+
+  <!-- Unencumbered slots: 48 base (vanilla 32). The sandbox carry multiplier still applies on top. -->
+  <set xpath="/entity_classes/entity_class[@name='playerMale']//triggered_effect[@cvar='.carryCapacityBase' and @operation='set']/@value">48</set>
+
+  <!-- Per-rank Pack Mule amounts shown in the vanilla perk text ("Carry X more items..."): +16 each rank. -->
+  <set xpath="/entity_classes/entity_class[@name='playerMale']//triggered_effect[starts-with(@cvar,'.packmuleCapacityL') and @operation='set']/@value">16</set>
+</configs>

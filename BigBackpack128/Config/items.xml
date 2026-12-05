@@ -1,0 +1,5 @@
+<configs>
+  <!-- Backpacks no longer add slots (the bag is always 128), so drop their slot bonus and its tooltip line. -->
+  <remove xpath="/items/item[starts-with(@name,'backpack')]/effect_group/passive_effect[@name='BagSize']" />
+  <remove xpath="/items/item[starts-with(@name,'backpack')]/effect_group/display_value[@name='dSlotCount']" />
+</configs>

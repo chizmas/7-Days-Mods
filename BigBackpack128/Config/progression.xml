@@ -1,0 +1,4 @@
+<configs>
+  <!-- Pack Mule unlocks (un-encumbers) one 16-slot row per rank: 48 -> 64, 80, 96, 112, 128. -->
+  <set xpath="/progression/perks/perk[@name='perkPackMule']/effect_group/passive_effect[@name='CarryCapacity']/@value">16,32,48,64,80</set>
+</configs>
